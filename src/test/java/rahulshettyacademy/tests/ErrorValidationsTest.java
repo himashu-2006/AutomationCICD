@@ -17,7 +17,7 @@ import rahulshettyacademy.pageobjects.ConfermationPage;
 import rahulshettyacademy.pageobjects.ProductCatalogue;
 
 public class ErrorValidationsTest extends BaseTest {
-
+   // new change add
 	// public static void main(String[] args) throws InterruptedException {
 
 	// ----------- Setup -----------
